@@ -87,6 +87,30 @@ We provide two options for tensor completion: LRTC, STDC. You can check `/mfmtc/
 
 `lrtc/stdc_tensor.mat` is the processed matrix after tensor completion.
 
+
+### Citing
+
+If you use this code or the proposed methodology in your research, please cite the following paper:
+
+```bibtex
+@article{zhang2021tensor,
+  author  = {Zhang, Jin and Feng, Fan and Han, TianYi and
+             Duan, Feng and Sun, Zhe and Caiafa, Cesar F. and
+             Sol{\'e}-Casals, Jordi},
+  title   = {A hybrid method to select morphometric features using
+             tensor completion and F-score rank for gifted children
+             identification},
+  journal = {Science China Technological Sciences},
+  year    = {2021},
+  volume  = {64},
+  pages   = {1863--1871},
+  doi     = {10.1007/s11431-020-1876-3},
+  url     = {https://doi.org/10.1007/s11431-020-1876-3}
+}
+```
+
+The paper is available at [Springer](https://doi.org/10.1007/s11431-020-1876-3).
+
 ### Contact
 
 Free free to contact me with any questions, requests. It's always nice to know that we've helped someone or made their work easier. Contributing to the project is also acceptable and warmly welcomed.
